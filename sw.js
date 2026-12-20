@@ -8,7 +8,7 @@
    downloaded by an update. The admin's "Prepare offline OCR" button stores them once in the separate
    cache "ocrpack-1" (it does not start with "mdcat-", so the clean-up below never removes it).
    Students never download them unless they use a feature that runs OCR. */
-var VERSION="2026.11.08.1";
+var VERSION="2026.12.20.1";
 var PREFIX="mdcat-";
 var CACHE=PREFIX+VERSION;
 var OCRFILES=["tesseract.min.js","worker.min.js","tesseract-core-simd-lstm.wasm.js","tesseract-core-lstm.wasm.js","eng.traineddata.gz"];
